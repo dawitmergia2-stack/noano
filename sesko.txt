@@ -1,0 +1,40 @@
+school-fantasy-league/
++-- package.json
++-- vite.config.ts
++-- tsconfig.json
++-- tailwind.config.ts
++-- postcss.config.js
++-- components.json
++-- drizzle.config.ts
++-- replit.md
++-- client/
+¦   +-- index.html
+¦   +-- src/
+¦       +-- main.tsx
+¦       +-- App.tsx
+¦       +-- index.css
+¦       +-- pages/
+¦       ¦   +-- home.tsx
+¦       ¦   +-- admin.tsx
+¦       ¦   +-- not-found.tsx
+¦       +-- components/
+¦       ¦   +-- team-builder.tsx
+¦       ¦   +-- formation-display.tsx
+¦       ¦   +-- player-list.tsx
+¦       ¦   +-- leaderboard.tsx
+¦       ¦   +-- admin-panel.tsx
+¦       ¦   +-- ui/ (various UI components)
+¦       +-- hooks/
+¦       ¦   +-- use-fantasy.ts
+¦       ¦   +-- use-toast.ts
+¦       ¦   +-- use-mobile.tsx
+¦       +-- lib/
+¦           +-- queryClient.ts
+¦           +-- utils.ts
++-- server/
+¦   +-- index.ts
+¦   +-- routes.ts
+¦   +-- storage.ts
+¦   +-- vite.ts
++-- shared/
+    +-- schema.ts
